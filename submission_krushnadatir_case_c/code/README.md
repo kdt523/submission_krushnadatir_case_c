@@ -3,8 +3,7 @@
 Run from the submission folder (one command):
 
     pip install -r code/requirements.txt
-    python code/run_pipeline.py                 # finds ../input_data or ./input_data
-    python code/run_pipeline.py --input <dir>   # or point at the raw CSV folder
+    python code/run_pipeline.py                 # reads ../input_data
 
 | File | Layer | What it does |
 |---|---|---|

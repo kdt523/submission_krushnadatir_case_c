@@ -1,11 +1,11 @@
-source_row,journal_id,line_no,company_code,fiscal_period,posting_date,entry_timestamp,gl_account,cost_center,debit_amount,credit_amount,currency,source,created_by,line_text,reject_reason
-3521,JEUS012026000343,1,US01,2026-06,2026-06-23,2026-06-23 15:38:00,120000,,2956997.49,0,USD,AUTO-AR,SYS_BATCH,Billing run,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-6994,JEMX012026000293,2,MX01,2026-05,2026-05-08,2026-05-08 12:35:00,400000,MX01SLS02,0,6246454.31,MXN,AUTO-AR,SYS_BATCH,Billing run,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-7249,JEMX012026000293,1,MX01,2026-05,2026-05-08,2026-05-08 12:35:00,120000,,6246454.31,0,MXN,AUTO-AR,SYS_BATCH,Billing run,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-7733,JEUS012026000343,2,US01,2026-06,2026-06-23,2026-06-23 15:38:00,400000,US01SLS02,0,2956997.49,USD,AUTO-AR,SYS_BATCH,Billing run,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-8182,JECA012026000369,2,CA01,2026-06,2026-06-10,2026-06-10 17:19:00,210000,,0,19930.29,CAD,AUTO-AP,SYS_BATCH,Vendor invoice,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-8770,JEUS012026000190,2,US01,2026-03,2026-03-31,2026-04-03 19:00:00,650000,US01FIN04,0,32311.39,USD,MANUAL,FIN7980,Reclass IT costs,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-9602,JEUS012026000190,1,US01,2026-03,2026-03-31,2026-04-03 19:00:00,640000,US01ITS05,32311.39,0,USD,MANUAL,FIN7980,Reclass IT costs,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-10188,JECA012026000369,1,CA01,2026-06,2026-06-10,2026-06-10 17:19:00,650000,CA01HRS06,19930.29,0,CAD,AUTO-AP,SYS_BATCH,Vendor invoice,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-10343,JECN012026000243,1,CN01,2026-04,2026-04-15,2026-04-15 12:40:00,710000,CN01ENG03,279216.54,0,CNY,AUTO-AP,SYS_BATCH,Vendor invoice,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
-10347,JECN012026000243,2,CN01,2026-04,2026-04-15,2026-04-15 12:40:00,210000,,0,279216.54,CNY,AUTO-AP,SYS_BATCH,Vendor invoice,"Exact duplicate of an earlier row (same journal_id, line_no and all values)"
+journal_id,line_no,company_code,fiscal_period,posting_date,entry_timestamp,gl_account,cost_center,debit_amount,credit_amount,currency,source,created_by,line_text
+JEUS012026000343,1,US01,2026-06,2026-06-23,2026-06-23 15:38:00,120000,,2956997.49,0,USD,AUTO-AR,SYS_BATCH,Billing run
+JEMX012026000293,2,MX01,2026-05,2026-05-08,2026-05-08 12:35:00,400000,MX01SLS02,0,6246454.31,MXN,AUTO-AR,SYS_BATCH,Billing run
+JEMX012026000293,1,MX01,2026-05,2026-05-08,2026-05-08 12:35:00,120000,,6246454.31,0,MXN,AUTO-AR,SYS_BATCH,Billing run
+JEUS012026000343,2,US01,2026-06,2026-06-23,2026-06-23 15:38:00,400000,US01SLS02,0,2956997.49,USD,AUTO-AR,SYS_BATCH,Billing run
+JECA012026000369,2,CA01,2026-06,2026-06-10,2026-06-10 17:19:00,210000,,0,19930.29,CAD,AUTO-AP,SYS_BATCH,Vendor invoice
+JEUS012026000190,2,US01,2026-03,2026-03-31,2026-04-03 19:00:00,650000,US01FIN04,0,32311.39,USD,MANUAL,FIN7980,Reclass IT costs
+JEUS012026000190,1,US01,2026-03,2026-03-31,2026-04-03 19:00:00,640000,US01ITS05,32311.39,0,USD,MANUAL,FIN7980,Reclass IT costs
+JECA012026000369,1,CA01,2026-06,2026-06-10,2026-06-10 17:19:00,650000,CA01HRS06,19930.29,0,CAD,AUTO-AP,SYS_BATCH,Vendor invoice
+JECN012026000243,1,CN01,2026-04,2026-04-15,2026-04-15 12:40:00,710000,CN01ENG03,279216.54,0,CNY,AUTO-AP,SYS_BATCH,Vendor invoice
+JECN012026000243,2,CN01,2026-04,2026-04-15,2026-04-15 12:40:00,210000,,0,279216.54,CNY,AUTO-AP,SYS_BATCH,Vendor invoice
