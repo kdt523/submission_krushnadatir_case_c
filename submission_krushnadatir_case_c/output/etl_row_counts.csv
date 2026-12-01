@@ -1,0 +1,6 @@
+table,source_rows,loaded,rejected
+fact_gl_line,11239,11229,10
+dim_account,31,30,1
+dim_fx_rate,72,72,0
+dim_cost_center,60,60,0
+dim_company,10,10,0
