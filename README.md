@@ -46,6 +46,61 @@ submission_krushnadatir_case_c/
 └── output/                      generated clean tables, DQ log, rejected rows, run log
 ```
 
+## Pipeline architecture
+
+```mermaid
+flowchart LR
+    subgraph RAW["1 · Raw layer"]
+        A1[gl_journal_lines.csv]
+        A2[chart_of_accounts.csv]
+        A3[cost_centers.csv]
+        A4[company_codes.csv]
+        A5[fx_rates.csv]
+    end
+
+    subgraph ETL["2 · Clean layer (etl.py)"]
+        B1[Read all columns as text]
+        B2[Fix / flag / reject rules]
+        B3[DQ log + rejected rows]
+    end
+
+    subgraph MODEL["3 · Target model (star schema)"]
+        C1[(fact_gl_line)]
+        C2[(dim_account)]
+        C3[(dim_fx_rate)]
+        C4[(dim_cost_center)]
+        C5[(dim_company)]
+    end
+
+    subgraph KPI["4 · KPI layer (kpis.py)"]
+        D1[Journal & monthly trial balance]
+        D2[Gross margin % by segment, USD]
+        D3[Close quality: manual % & late]
+        D4[Claim checks: EG April, eMobility]
+    end
+
+    subgraph OUT["5 · Presentation (report.py)"]
+        E1[Case_C_Results.xlsx]
+    end
+
+    RAW --> B1 --> B2 --> B3
+    B2 --> MODEL
+    MODEL --> KPI --> OUT
+    B3 --> OUT
+```
+
+`run_pipeline.py` runs the five layers in order with one command.
+
+| Layer | What happens | Why |
+|---|---|---|
+| **1. Raw** | The five source CSVs are read exactly as extracted. Every column is read as text so that values like `' 400000'` or `'131000.0'` aren't silently changed. | Keeps the source untouched, so every fix is visible in code. |
+| **2. Clean** (`etl.py`) | Each rule fixes, flags or rejects data and writes a row to `dq_log`. Fixes: trimming account codes, filling blank currency, moving negative debits to the credit side, correcting FX rates. Flags: wrong posting dates, unmapped account 599999, closed cost centers, unbalanced journals. Rejects: exact duplicates only, saved to `rejected_gl_lines`. | No row is dropped silently, and every decision is traceable. |
+| **3. Target model** | A star schema: one fact table at journal-line grain, joined to accounts, FX rates, cost centers and companies. Each line carries USD amounts (`local × avg_rate` of the `fiscal_period`), a signed amount (`debit − credit`), and `is_manual`, `is_late`, `balance_status` and `dq_flags` columns. Saved as CSV and SQLite. | One clean, reusable table that every KPI reads from. |
+| **4. KPIs** (`kpis.py`) | Journal and company-month balance checks (±0.01 rounding tolerance), gross margin % by segment and month (intercompany excluded), manual and late journal rates, and side-by-side "dashboard vs validated" checks for both claims. | Business logic is kept separate from cleaning, so a rule can be changed in one place. |
+| **5. Presentation** (`report.py`) | Writes every number, table and chart into the workbook. KPI tabs are rebuilt on each run. | Nothing is typed by hand, so the workbook always matches the code. |
+
+**Controls built in:** the run stops if loaded + rejected rows don't equal source rows, if the `journal_id + line_no` key isn't unique, if any line has no FX rate, or if a negative amount survives cleaning. The run is re-runnable: the same input always gives identical output. Rule settings (rounding tolerance, FX outlier factor) are constants at the top of `etl.py`.
+
 ## Pipeline at a glance
 
 | Table | Grain | Rows in → loaded / rejected |
