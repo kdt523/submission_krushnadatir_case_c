@@ -1,0 +1,6 @@
+table,grain,source_rows,loaded,rejected
+fact_gl_line,journal line (journal_id + line_no),11239,11229,10.0
+dim_account,GL account,31,30,1.0
+dim_fx_rate,currency x month,72,72,
+dim_cost_center,cost center,60,60,0.0
+dim_company,company code,10,10,0.0

@@ -1,0 +1,32 @@
+﻿gl_account,account_name,account_type,fs_line,is_intercompany
+110000,Cash at Bank,Asset,Balance Sheet,N
+120000,Trade Receivables,Asset,Balance Sheet,N
+130000,Inventory - Raw Material,Asset,Balance Sheet,N
+131000,Inventory - Finished Goods,Asset,Balance Sheet,N
+150000,Property Plant & Equipment,Asset,Balance Sheet,N
+160000,Prepaid Expenses,Asset,balance sheet,N
+210000,Trade Payables,Liability,balance sheet,N
+220000,Accrued Payroll,Liability,Balance Sheet,N
+230000,Accrued Expenses,Liability,Balance Sheet,N
+240000,Income Tax Payable,Liability,Balance Sheet,N
+300000,Retained Earnings,Equity,Balance Sheet,N
+400000,Product Revenue,Revenue,Revenue,N
+410000,Service Revenue,Revenue,Revenue,N
+420000,Intercompany Revenue,Revenue,Revenue,Y
+500000,Material Cost,Expense,Cost of Sales,N
+510000,Direct Labour,Expense,Cost of Sales,N
+520000,Manufacturing Overhead,Expense,Cost of Sales,N
+530000,Inbound Freight,Expense,Cost of Sales,N
+540000,Intercompany Cost of Sales,Expense,Cost of Sales,Y
+600000,Salaries & Wages,Expense,sg&a,N
+610000,Employee Benefits,Expense,SG&A,N
+620000,Travel & Entertainment,Expense,SG&A,N
+630000,Rent & Facilities,Expense,SG&A,N
+640000,IT & Software,Expense,SG&A,N
+650000,Professional Fees,Expense,SG&A,N
+660000,Depreciation,Expense,SG&A,N
+700000,R&D Salaries,Expense,R&D,N
+710000,R&D Materials & Prototypes,Expense,r&d,N
+800000,Interest Expense,Expense,Other,N
+810000,FX Gain / Loss,Expense,Other,N
+410000,Services Revenue (old),Revenue,revenue,N

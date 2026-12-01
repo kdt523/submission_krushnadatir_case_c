@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.zip
+.venv/
+venv/
+~$*.xlsx
+.vscode/
+*.code-workspace

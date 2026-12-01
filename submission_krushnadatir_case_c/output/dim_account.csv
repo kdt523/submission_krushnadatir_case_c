@@ -1,0 +1,31 @@
+gl_account,account_name,account_type,fs_line,is_intercompany
+110000,Cash at Bank,Asset,Balance Sheet,False
+120000,Trade Receivables,Asset,Balance Sheet,False
+130000,Inventory - Raw Material,Asset,Balance Sheet,False
+131000,Inventory - Finished Goods,Asset,Balance Sheet,False
+150000,Property Plant & Equipment,Asset,Balance Sheet,False
+160000,Prepaid Expenses,Asset,Balance Sheet,False
+210000,Trade Payables,Liability,Balance Sheet,False
+220000,Accrued Payroll,Liability,Balance Sheet,False
+230000,Accrued Expenses,Liability,Balance Sheet,False
+240000,Income Tax Payable,Liability,Balance Sheet,False
+300000,Retained Earnings,Equity,Balance Sheet,False
+400000,Product Revenue,Revenue,Revenue,False
+410000,Service Revenue,Revenue,Revenue,False
+420000,Intercompany Revenue,Revenue,Revenue,True
+500000,Material Cost,Expense,Cost of Sales,False
+510000,Direct Labour,Expense,Cost of Sales,False
+520000,Manufacturing Overhead,Expense,Cost of Sales,False
+530000,Inbound Freight,Expense,Cost of Sales,False
+540000,Intercompany Cost of Sales,Expense,Cost of Sales,True
+600000,Salaries & Wages,Expense,SG&A,False
+610000,Employee Benefits,Expense,SG&A,False
+620000,Travel & Entertainment,Expense,SG&A,False
+630000,Rent & Facilities,Expense,SG&A,False
+640000,IT & Software,Expense,SG&A,False
+650000,Professional Fees,Expense,SG&A,False
+660000,Depreciation,Expense,SG&A,False
+700000,R&D Salaries,Expense,R&D,False
+710000,R&D Materials & Prototypes,Expense,R&D,False
+800000,Interest Expense,Expense,Other,False
+810000,FX Gain / Loss,Expense,Other,False
